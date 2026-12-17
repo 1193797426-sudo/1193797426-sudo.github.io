@@ -41,6 +41,7 @@ jobs:
               open(p, 'wb').write(data)
               print('fetched', p, len(data))
           PY
+          curl -fsSL https://lingyu-music.surge.sh/lyrics.json -o lyrics.json
           touch .nojekyll
 
       - name: Commit and push
